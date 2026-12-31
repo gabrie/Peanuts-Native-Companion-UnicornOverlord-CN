@@ -41,3 +41,7 @@ zip 大小 1,398,888 字节，SHA-256 `250de56b88db107825e887cac75918879a8bd777f
 - **1.0.3 修复**：Spoiler Shield 改「防剧透」；字体短字形 bearing_y 逐字修正（一/顿号/句号等不再浮高，根源是生成脚本把所有字 bearing_y 写死 58，短字形浮高）；同伴页亲密度文案 %s/%u 参数传反（汉化调换占位符顺序参数没跟上）导致老存档进同伴页 crash，已换回并给 pub_sf 加 format 编译检查全模块扫描无同类错位。
 - **1.0.4 修复**：头像表读条目+0x30 并同名回退，见偏移核实。1.0.3 误改基址读+0 导致头像全没，实证后修正，模拟五人头像文件名全对才打包。
 - **设置页英文**：SETTINGS/BACK 是 peanutduo 运行时写死，不在 companion 包里，已在 peanutduo 引擎改设置/返回（随 peanutduo 新版生效）。
+
+## 许可
+
+GPL-3.0，见 LICENSE。基于 igawa6/eden-duo-companions 官方包修改，上游项目同为 GPL-3.0。
